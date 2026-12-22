@@ -1,21 +1,29 @@
-# Academy : versions publiées
+# Academy
 
-Academy est une application Windows de guides et de conseils : des fiches courtes, un guide pas à pas, un glossaire relié aux fiches et une recherche. Projet communautaire non officiel. Le code source est privé ; ce dépôt ne contient que les versions prêtes à installer.
+Un guide Windows pour les joueurs : des fiches courtes, un guide pas à pas et un glossaire illustré. Tout se lit hors ligne. Projet communautaire non officiel.
 
 ## Installer
 
-1. Ouvrez la [dernière version](https://github.com/Foxi6/academy-versions/releases/latest) et téléchargez `Academy-X.Y.Z-windows.zip`.
-2. Décompressez l'archive dans un dossier à vous (Documents ou un autre disque, pas `Program Files`).
-3. Lancez `academy.exe` dans le dossier `Academy`.
-
-Windows peut afficher « Windows a protégé votre ordinateur », car l'application n'a pas de certificat commercial : cliquez sur « Informations complémentaires », puis « Exécuter quand même ».
+**[Télécharger la dernière version](https://github.com/Foxi6/academy-versions/releases/latest)**, fichier `Installer-Academy-X.Y.Z.exe`, puis ouvrez-le. Il installe Academy pour vous seul, sans droits d'administrateur, avec un raccourci dans le menu Démarrer.
 
 Il faut Windows 10 ou 11, en 64 bits.
 
+**Windows affiche « Windows a protégé votre ordinateur » ?** Academy est récente et n'a pas de certificat payant : Windows ne la connaît pas encore. Cliquez sur « Informations complémentaires », puis « Exécuter quand même ». Téléchargez Academy uniquement depuis cette page. L'empreinte SHA-256 de l'installateur est indiquée sous chaque version ; pour la comparer, ouvrez PowerShell dans le dossier du fichier :
+
+```powershell
+Get-FileHash .\Installer-Academy-X.Y.Z.exe
+```
+
 ## Mises à jour
 
-Academy les propose elle-même dans **Paramètres › Mises à jour**. Chaque version est signée : l'application refuse un fichier modifié ou qui ne vient pas d'ici. Rien ne s'installe sans votre accord, et vos données sont sauvegardées avant.
+Academy les propose elle-même dans **Paramètres › Mises à jour**, et rien ne s'installe sans votre accord. Chaque version est signée : l'application refuse un fichier modifié ou qui ne vient pas d'ici. Vos favoris, votre progression et vos réglages sont sauvegardés avant.
 
-## Contenu actuel
+## Désinstaller
 
-Les fiches livrées sont des exemples fictifs, signalés comme tels dans l'application.
+Paramètres de Windows › Applications › Applications installées › Academy. Vos favoris et votre progression sont gardés, sauf si vous demandez de les effacer.
+
+## Vie privée
+
+Academy n'a pas de compte et n'envoie ni identifiant, ni statistique, ni contenu. Elle contacte GitHub pour savoir si une version est sortie, une fois par jour au plus, et pour la télécharger si vous l'acceptez. Comme pour toute page web, GitHub voit alors votre adresse IP. Vous pouvez couper cette recherche dans les paramètres.
+
+Le code source est privé ; ce dépôt ne contient que les versions à installer.
