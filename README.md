@@ -16,7 +16,7 @@ Get-FileHash .\Installer-Academy-X.Y.Z.exe
 
 ## Mises à jour
 
-Academy les propose elle-même dans **Paramètres › Mises à jour**, et rien ne s'installe sans votre accord. Chaque version est signée : l'application refuse un fichier modifié ou qui ne vient pas d'ici. Vos favoris, votre progression et vos réglages sont sauvegardés avant.
+Academy les propose elle-même dans **Paramètres › Mises à jour**, et rien ne s'installe sans votre accord. Chaque version est signée : l'application refuse un fichier modifié ou qui ne vient pas d'ici. Vos favoris, votre historique et vos réglages sont sauvegardés avant.
 
 ## Signaler une erreur
 
@@ -24,7 +24,7 @@ Un chiffre dépassé, un conseil faux ? Le bouton « Signaler une erreur », au 
 
 ## Désinstaller
 
-Paramètres de Windows › Applications › Applications installées › Academy. Vos favoris et votre progression sont gardés, sauf si vous demandez de les effacer.
+Paramètres de Windows › Applications › Applications installées › Academy. Vos favoris, votre historique et vos réglages sont gardés, sauf si vous demandez de les effacer.
 
 ## Vie privée
 
