@@ -18,12 +18,16 @@ Get-FileHash .\Installer-Academy-X.Y.Z.exe
 
 Academy les propose elle-même dans **Paramètres › Mises à jour**, et rien ne s'installe sans votre accord. Chaque version est signée : l'application refuse un fichier modifié ou qui ne vient pas d'ici. Vos favoris, votre progression et vos réglages sont sauvegardés avant.
 
+## Signaler une erreur
+
+Un chiffre dépassé, un conseil faux ? Le bouton « Signaler une erreur », au bas de chaque fiche, ouvre la [page des signalements](https://github.com/Foxi6/academy-versions/issues) déjà remplie. Relisez, puis envoyez : il faut un compte GitHub, gratuit. Le message est public, n'y mettez rien de personnel.
+
 ## Désinstaller
 
 Paramètres de Windows › Applications › Applications installées › Academy. Vos favoris et votre progression sont gardés, sauf si vous demandez de les effacer.
 
 ## Vie privée
 
-Academy n'a pas de compte et n'envoie ni identifiant, ni statistique, ni contenu. Elle contacte GitHub pour savoir si une version est sortie, une fois par jour au plus, et pour la télécharger si vous l'acceptez. Comme pour toute page web, GitHub voit alors votre adresse IP. Vous pouvez couper cette recherche dans les paramètres.
+Academy n'a pas de compte et n'envoie ni identifiant, ni statistique, ni contenu. Elle contacte GitHub pour savoir si une version est sortie, une fois par jour au plus, et pour la télécharger si vous l'acceptez. Comme pour toute page web, GitHub voit alors votre adresse IP. Vous pouvez couper cette recherche dans les paramètres. Un signalement d'erreur part de votre navigateur, et seulement si vous l'envoyez vous-même.
 
 Le code source est privé ; ce dépôt ne contient que les versions à installer.
