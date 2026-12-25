@@ -2,13 +2,15 @@
 
 Un guide Windows pour les joueurs : des fiches courtes, un guide pas à pas et un glossaire illustré. Tout se lit hors ligne. Projet communautaire non officiel.
 
+**[Voir le site d'Academy](https://foxi6.github.io/academy/)** : l'application en images, et comment l'installer.
+
 ## Installer
 
 **[Télécharger la dernière version](https://github.com/Foxi6/academy-versions/releases/latest)**, fichier `Installer-Academy-X.Y.Z.exe`, puis ouvrez-le. Il installe Academy pour vous seul, sans droits d'administrateur, avec un raccourci dans le menu Démarrer.
 
 Il faut Windows 10 ou 11, en 64 bits.
 
-**Windows affiche « Windows a protégé votre ordinateur » ?** Academy est récente et n'a pas de certificat payant : Windows ne la connaît pas encore. Cliquez sur « Informations complémentaires », puis « Exécuter quand même ». Téléchargez Academy uniquement depuis cette page. L'empreinte SHA-256 de l'installateur est indiquée sous chaque version ; pour la comparer, ouvrez PowerShell dans le dossier du fichier :
+**Windows affiche « Windows a protégé votre ordinateur » ?** Academy est récente et n'a pas de certificat payant : Windows ne la connaît pas encore. Cliquez sur « Informations complémentaires », puis « Exécuter quand même ». Téléchargez Academy uniquement depuis son site ou depuis cette page. L'empreinte SHA-256 de l'installateur est indiquée sous chaque version ; pour la comparer, ouvrez PowerShell dans le dossier du fichier :
 
 ```powershell
 Get-FileHash .\Installer-Academy-X.Y.Z.exe
