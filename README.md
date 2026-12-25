@@ -1,6 +1,8 @@
 # Academy
 
-Un guide Windows pour les joueurs : des fiches courtes, un guide pas à pas et un glossaire illustré. Tout se lit hors ligne. Projet communautaire non officiel.
+Un guide Windows pour les joueurs : des fiches courtes, un guide pas à pas et un glossaire illustré. Tout se lit hors ligne.
+
+Projet communautaire non officiel, fait en **vibecoding** : une IA écrit le code et les textes, et dessine les schémas, à partir d'idées et de choix humains.
 
 **[Voir le site d'Academy](https://foxi6.github.io/academy/)** : l'application en images, et comment l'installer.
 
