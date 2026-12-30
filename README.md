@@ -30,7 +30,7 @@ Academy les propose elle-même dans **Paramètres › Mises à jour**, et rien n
 
 ## Signaler une erreur
 
-Un chiffre dépassé, un conseil faux ? Le bouton « Signaler une erreur », au bas de chaque fiche, ouvre la [page des signalements](https://github.com/Foxi6/academy-versions/issues) déjà remplie. Relisez, puis envoyez : il faut un compte GitHub, gratuit. Le message est public, n'y mettez rien de personnel.
+Un chiffre dépassé, un conseil faux ? Le bouton « Signaler une erreur », au bas de chaque fiche, prépare le message pour vous. Sans l'app, [ouvrez un message à compléter](https://github.com/Foxi6/academy-versions/issues/new?title=Erreur%20dans%20Academy&body=%3C%21--%20Compl%C3%A9tez%20ci-dessous%2C%20puis%20envoyez%20avec%20le%20bouton%20vert.%20Tout%20le%20monde%20peut%20lire%20ce%20message%20%3A%20n%27y%20mettez%20rien%20de%20personnel.%20--%3E%0A%0A%2A%2AO%C3%B9%20est%20l%27erreur%20%3F%2A%2A%20%28la%20fiche%2C%20le%20v%C3%A9hicule%2C%20ou%20la%20page%20du%20site%29%0A%0A%0A%2A%2AQu%27est-ce%20qui%20ne%20va%20pas%20%3F%2A%2A%0A%0A). Relisez, puis envoyez : il faut un compte GitHub, gratuit. Le message est public, n'y mettez rien de personnel.
 
 ## Désinstaller
 
